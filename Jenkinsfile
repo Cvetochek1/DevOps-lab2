@@ -9,6 +9,7 @@ pipeline {
                         playbook: 'run_playbook.yml',
                         inventory: 'hosts',
                         credentialsId: 'ansible-ssh-keys',
+                        disableHostKeyChecking: true,
                         tags: 'prepare'
                     )
                 }
@@ -21,6 +22,7 @@ pipeline {
                         playbook: 'run_playbook.yml',
                         inventory: 'hosts',
                         credentialsId: 'ansible-ssh-keys',
+                        disableHostKeyChecking: true,
                         tags: 'deploy'
                     )
                 }
